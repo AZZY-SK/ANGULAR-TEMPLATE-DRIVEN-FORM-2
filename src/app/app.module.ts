@@ -30,7 +30,8 @@ import{CustomCreditCard}from'./custom directive/cssCreditcard.directive'
 import{SummaryPipe}from'./pipes/summary.pipe'
 import{todopipe}from'./pipes/todo.pipe';
 import { ProductComponent } from './shared/component/product/product.component';
-import{ProductPipe}from './pipes/product.pipe'
+import{ProductPipe}from './pipes/product.pipe';
+import { TemplatedrivenformComponent } from './shared/component/templatedrivenform/templatedrivenform.component'
 @NgModule({
   declarations: [
     AppComponent,
@@ -52,7 +53,8 @@ import{ProductPipe}from './pipes/product.pipe'
     SummaryPipe,
     todopipe,
     ProductComponent,
-    ProductPipe
+    ProductPipe,
+    TemplatedrivenformComponent
   ],
   imports: [
     BrowserModule,

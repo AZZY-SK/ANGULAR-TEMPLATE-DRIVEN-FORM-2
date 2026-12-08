@@ -1,0 +1,20 @@
+
+
+.head{
+     background-color: rgb(53, 1, 1);
+    //  color: rgb(226, 209, 189);
+     color: bisque;
+}
+
+.btn{
+      background-color: rgb(53, 1, 1);
+      color: bisque;
+      width: 250px;
+      border-radius: 10px;
+}
+
+.ng-invalid.ng-touched,
+.ng-invalid.ng-dirty{
+      border-color: brown;
+}
+

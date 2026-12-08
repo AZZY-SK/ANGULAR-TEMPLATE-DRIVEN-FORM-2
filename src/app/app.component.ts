@@ -26,4 +26,6 @@ export class AppComponent {
       //      address:'delhi',
       //      date:new Date(2026,11,4).toDateString()
       // }
+
+      // date=new Date();
 }
