@@ -1,0 +1,49 @@
+
+.ng-invalid.ng-touched,
+.ng-invalid.ng-dirty{
+      border-color: brown;
+}
+
+.card-header{
+      background-color: rgb(2, 9, 72);
+      border-radius: 0px;
+}
+
+.card{
+     border-radius: 30px;
+     overflow: hidden;
+       box-shadow: 0 10px 35px rgba(2, 9, 72, 0.18);
+        background-color: #ffffff;
+          transition: all 0.3s ease;
+}
+ 
+.form-control {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    // padding: 12px 15px;
+    // transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 15px 40px rgba(2, 9, 72, 0.25);
+    transform: translateY(-3px);
+}
+
+//  body {
+//     background: linear-gradient(
+//         135deg,
+//         #191e39,
+//         #f7f5f5,
+//         #6f7074
+//     );
+// }
+
+
+.btn{
+      background-color: rgb(2, 9, 72);
+      width: 250px;
+      border-radius: 10px;
+       font-weight: 500;
+      
+
+}

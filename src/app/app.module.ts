@@ -31,7 +31,8 @@ import{SummaryPipe}from'./pipes/summary.pipe'
 import{todopipe}from'./pipes/todo.pipe';
 import { ProductComponent } from './shared/component/product/product.component';
 import{ProductPipe}from './pipes/product.pipe';
-import { TemplatedrivenformComponent } from './shared/component/templatedrivenform/templatedrivenform.component'
+import { TemplatedrivenformComponent } from './shared/component/templatedrivenform/templatedrivenform.component';
+import { Templatedrivenform2Component } from './shared/component/templatedrivenform2/templatedrivenform2.component'
 @NgModule({
   declarations: [
     AppComponent,
@@ -54,7 +55,8 @@ import { TemplatedrivenformComponent } from './shared/component/templatedrivenfo
     todopipe,
     ProductComponent,
     ProductPipe,
-    TemplatedrivenformComponent
+    TemplatedrivenformComponent,
+    Templatedrivenform2Component
   ],
   imports: [
     BrowserModule,
